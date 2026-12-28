@@ -1,0 +1,10 @@
+body{margin:0;background:#fff;color:#12303a;font:400 16px/1.7 "Hind Vadodara",system-ui,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}
+header{background:#062b38;padding:20px 24px}
+.brand{color:#fff;text-decoration:none;font-weight:500;display:inline-flex;align-items:center;gap:11px}.brand img{width:32px;height:32px;border-radius:8px}
+main{max-width:720px;margin:0 auto;padding:48px 24px 72px}
+h1{font-size:32px;line-height:1.2;font-weight:500;letter-spacing:-.01em;margin:0 0 4px}h2{font-size:19px;line-height:1.35;font-weight:500;margin:34px 0 6px}
+p{margin:0 0 10px}b{font-weight:600}a{color:#0b6a80}ul{padding-left:20px;margin:6px 0 12px}
+.muted{color:#5b727b;font-size:14px;margin-bottom:28px}
+footer{background:#062b38;color:#b9d0d7;text-align:center;padding:24px;font-size:14px}footer a{color:#b9d0d7}
+a:focus-visible{outline:2px solid #f3c969;outline-offset:4px}
