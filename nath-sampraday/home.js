@@ -19,6 +19,8 @@ new IntersectionObserver(function(l){clearInterval(timer);if(l[0].isIntersecting
 var row=d.querySelector('.shots');d.querySelectorAll('.arrows button').forEach(function(e,i){e.addEventListener('click',function(){row.scrollBy({left:(i?1:-1)*Math.max(260,row.clientWidth*.6),behavior:still?'auto':'smooth'})})});
 var menu=d.querySelector('.menu'),wide=matchMedia('(min-width:821px)');function fit(){menu.open=wide.matches}fit();wide.addEventListener('change',fit);
 menu.addEventListener('click',function(e){if(e.target.tagName==='A'&&!wide.matches)menu.open=false});
+// The splash opens as in the app: logo first, then the turning yantra
+var sp=d.querySelector('.splash');if('IntersectionObserver' in window)new IntersectionObserver(function(e,o){if(e[0].isIntersecting){sp.classList.add('go');o.disconnect()}},{threshold:.35}).observe(sp);
 // Sparks of the dhuni (sacred fire) rising behind the word
 var c=d.getElementById('sparks');if(still)return;var g=c.getContext('2d'),w,h,p=[],run=false;
 function size(){var q=Math.min(devicePixelRatio||1,2);w=c.clientWidth;h=c.clientHeight;c.width=w*q;c.height=h*q;g.setTransform(q,0,0,q,0,0)}
