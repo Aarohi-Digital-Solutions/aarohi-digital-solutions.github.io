@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /nath-sampraday/app/
 
 Sitemap: https://aarohi-digital-solutions.github.io/sitemap.xml
